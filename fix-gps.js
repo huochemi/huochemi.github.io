@@ -1773,6 +1773,9 @@ function printClockVisibility(calibrators, points, offsetHours) {
  */
 async function runTrack(dirName, { tz, yes, amapKey }) {
   const dirPath = path.join(ORIGIN_DIR, dirName);
+  // 与锚点路 runReview 对齐：扫描阶段 resolveThumbSrc 会把 HEIC 转临时 JPEG 写进
+  // REVIEW_OUT_DIR，故必须先建目录（否则 sips 报 "Cannot to rename temporary file"）
+  await fs.mkdir(REVIEW_OUT_DIR, { recursive: true });
   const { photos } = await scanDirForReview(dirName);
 
   const targets = photos.filter((p) => p.kind === 'target');
