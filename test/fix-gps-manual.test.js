@@ -113,7 +113,7 @@ describe('契约：npm 脚本名 = 预设 flag 的快捷方式', () => {
     fs.readFileSync(path.join(__dirname, '..', 'package.json'), 'utf-8'),
   );
 
-  test('fix-gps:manual 预设 --coord', () => {
-    assert.match(pkg.scripts['fix-gps:manual'], /^node fix-gps\.js --coord$/);
+  test('fix-gps:manual 不预置互斥 flag（--coord 需运行时带坐标值）', () => {
+    assert.match(pkg.scripts['fix-gps:manual'], /^node fix-gps\.js$/);
   });
 });
