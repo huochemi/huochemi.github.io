@@ -699,7 +699,8 @@ function reportDeviceTypes(photos) {
 /**
  * 混合来源点位提示（只报告：不修改任何文件、不改变退出码、不写进 output.json）
  *
- * "混合" = 同一点位内出现了 **≥2 种补坐标通道**（anchor 锚点复制 / gpx 轨迹插值）。
+ * "混合" = 同一点位内出现了 **≥2 种补坐标通道**（anchor 锚点复制 / gpx 轨迹插值 /
+ * manual 手动固定坐标）。
  * 这是**合法状态**，不是错误：轨迹只覆盖"按下记录"之后的时段，窗口外的照片只能借
  * 锚点，两条通道按照片共存是常态（2026-10-07 用户拍板：不靠"避免混合"来解决，而是
  * 让混合成为一等公民 + 每张照片的来源可判别）。
@@ -727,7 +728,7 @@ function reportMixedSources(ready) {
     );
   }
   if (lines.length === 0) return;
-  console.log('\n混合来源点位（同一点位内两条补坐标通道并用，属合法状态）：');
+  console.log('\n混合来源点位（同一点位内多条补坐标通道并用，属合法状态）：');
   for (const line of lines) {
     console.log(`  ${line}`);
   }
@@ -823,9 +824,9 @@ function printUsage() {
 // 坐标溯源标记前缀：fix-gps 补坐标时写进 GPSProcessingMethod，用于把"复制来的
 // 坐标"与原生坐标区分开。前缀必须存在——相机会自己写该标签（如 "GPS" / "Apple"），
 // 没有前缀就无法区分。完整格式：
-//   `hcm-geosource mode=<anchor|gpx> ref=<参照> date=<日期>`
-// mode 记录坐标来自哪条补坐标通道（锚点复制 / GPX 轨迹插值）——同一点位内两条通道
-// 可以按照片共存，靠它就事后可判别（见 docs/photo-metadata.md）
+//   `hcm-geosource mode=<anchor|gpx|manual> ref=<参照> date=<日期>`
+// mode 记录坐标来自哪条补坐标通道（锚点复制 / GPX 轨迹插值 / 手动指定固定坐标）——
+// 同一点位内多条通道可以按照片共存，靠它就事后可判别（见 docs/photo-metadata.md）
 const GEO_SOURCE_PREFIX = 'hcm-geosource';
 
 // 同位置锚点合并的距离判据（米）：相距小于此值的锚点视为"同一处"。
@@ -881,7 +882,7 @@ function decodeUndefinedText(raw) {
 
 /**
  * 解析坐标溯源标记，得到补坐标通道与参照文件名：
- *   `hcm-geosource mode=<anchor|gpx> ref=<参照> date=<YYYY-MM-DD>`
+ *   `hcm-geosource mode=<anchor|gpx|manual> ref=<参照> date=<YYYY-MM-DD>`
  *
  * **缺 `mode=` ⇒ mode = 'anchor'**：不是 fallback，而是**准确的历史陈述** ——
  * 溯源标记 2026-10-03（提交 236d984）引入、`mode=` 2026-10-07 才加，中间写入的坐标
@@ -1013,7 +1014,7 @@ async function readVideoMeta(filePath) {
       make: tags.Make,
       model: tags.Model,
       geoSource: geoTag?.ref,
-      // 补坐标通道（anchor / gpx）。**只用于收尾汇总的"混合来源点位"提示**，
+      // 补坐标通道（anchor / gpx / manual）。**只用于收尾汇总的"混合来源点位"提示**，
       // 不进 output.json（前端不消费，写进去就是可推导的冗余字段）。
       geoMode: geoTag?.mode,
       duration:

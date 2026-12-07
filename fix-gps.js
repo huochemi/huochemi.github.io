@@ -618,7 +618,7 @@ function waitKey() {
 const GEO_SOURCE_PREFIX = 'hcm-geosource';
 // 可写入的通道取值白名单：写错会永久留在原片的 EXIF 里（且要逐张重写才能改），
 // 故在写入端拦住拼错，不给"写进去再发愁"的机会。
-const GEO_MODES = new Set(['anchor', 'gpx']);
+const GEO_MODES = new Set(['anchor', 'gpx', 'manual']);
 
 /** 生成溯源标记值：`hcm-geosource mode=<通道> ref=<参照文件名> date=<YYYY-MM-DD>` */
 function buildGeoSourceValue(refFileName, mode) {
@@ -708,6 +708,28 @@ async function writeGpsFromTrack(target, point, trackFileName) {
   );
   await execFileAsync('exiftool', args);
   await verifyGps(target, point);
+}
+
+/**
+ * 手动通道：把用户指定的固定坐标**直接写进**目标（没有参照文件、没有轨迹）。
+ * 与 writeGpsFromTrack 同构：`-n` 写十进制数、方位标记按符号给出。
+ * 溯源标记 mode=manual，`ref=` 存坐标串本身（`<lng>,<lat>`）——因为手动坐标没有
+ * 参照文件，"来源"就是那个坐标值，output.json 的 geoSource 会原样透传。
+ * 海拔不写（用户只给经纬度）：宁缺毋假，不编造高程。
+ */
+async function writeGpsFromCoord(target, lng, lat) {
+  const args = [
+    '-overwrite_original',
+    '-n',
+    `-GPSLatitude=${lat}`,
+    `-GPSLatitudeRef=${lat >= 0 ? 'N' : 'S'}`,
+    `-GPSLongitude=${lng}`,
+    `-GPSLongitudeRef=${lng >= 0 ? 'E' : 'W'}`,
+    `-GPSProcessingMethod=${buildGeoSourceValue(`${lng},${lat}`, 'manual')}`,
+    target.filePath,
+  ];
+  await execFileAsync('exiftool', args);
+  await verifyGps(target, { lat, lng, ele: null });
 }
 
 // ---------------------------------------------------------------------------
@@ -2250,6 +2272,7 @@ function parseArgs(argv) {
     anchor: false,
     track: false,
     tz: undefined,
+    coord: undefined,
   };
   const positional = [];
   for (let i = 0; i < argv.length; i++) {
@@ -2266,6 +2289,13 @@ function parseArgs(argv) {
       args.anchor = true;
     } else if (arg === '--track') {
       args.track = true;
+    } else if (arg === '--coord') {
+      const value = argv[i + 1];
+      if (value === undefined || value.startsWith('--')) {
+        throw new Error('参数 --coord 缺少坐标值（示例：--coord "22.2902678,113.9381961"）');
+      }
+      args.coord = parseCoord(value);
+      i++;
     } else if (arg === '--gpx') {
       // 2026-10-07 改名：通道名从"数据格式"（gpx）改成"数据实体"（track）——将来若
       // 支持 .fit / .tcx 不必再改名。旧命令可能还在终端历史里，给明确指引而不是让它
@@ -2315,8 +2345,8 @@ function parseArgs(argv) {
         '（各自的页面/报告不同），同一点位内可按照片共存',
     );
   }
-  if (args.yes && !args.target && !args.planStdin && !args.track) {
-    throw new Error('--yes 只能在 --target / --plan-stdin / --track 模式下使用');
+  if (args.yes && !args.target && !args.planStdin && !args.track && !args.coord) {
+    throw new Error('--yes 只能在 --target / --plan-stdin / --track / --coord 模式下使用');
   }
   if (args.all && (!args.dir || !args.ref)) {
     throw new Error('--all 需要同时指定文件夹（位置参数）与 --ref <参照文件名>');
@@ -2359,6 +2389,22 @@ function parseArgs(argv) {
       );
     }
   }
+  if (args.coord) {
+    if (!args.dir) {
+      throw new Error('--coord 需要同时以位置参数指定文件夹');
+    }
+    // 手动通道是第三条独立通道，与其它通道/形态参数互斥（判定点唯一）
+    if (args.anchor || args.track) {
+      throw new Error(
+        '--coord 不能与 --anchor / --track 同时使用：三条补坐标通道必须分开跑',
+      );
+    }
+    if (args.target || args.ref || args.all || args.review || args.planStdin || args.tz) {
+      throw new Error(
+        '--coord 不能与 --target / --ref / --all / --review / --plan-stdin / --tz 同时使用',
+      );
+    }
+  }
   if (args.tz !== undefined && !args.track) {
     throw new Error('--tz 只在 --track 模式下有意义（锚点路不需要时区）');
   }
@@ -2388,8 +2434,39 @@ function parseTzValue(raw) {
   return sign * hours;
 }
 
+/**
+ * 解析 --coord 值（"<经度>,<纬度>"），与 new-place.js 的 parseCoord 同款。
+ * 只收纯数字，不接受 URL（Google Maps / 高德链接需用户先自己提取经纬度数字）。
+ * @param {string} value 命令行给的原始值
+ * @returns {{lng: number, lat: number}}
+ */
+function parseCoord(value) {
+  const parts = String(value)
+    .split(',')
+    .map((s) => s.trim());
+  if (parts.length !== 2 || parts.some((s) => s === '')) {
+    throw new Error(
+      `--coord 格式不对："${value}"——应为 "<经度>,<纬度>"，例："22.2902678,113.9381961"`,
+    );
+  }
+  const [lng, lat] = parts.map(Number);
+  if (!Number.isFinite(lng) || !Number.isFinite(lat)) {
+    throw new Error(
+      `--coord 必须是两个数字："${value}"（不接受空值或非数字）`,
+    );
+  }
+  if (lng < -180 || lng > 180 || lat < -90 || lat > 90) {
+    throw new Error(
+      `--coord 超出合法范围："${value}"——经度 -180~180、纬度 -90~90。\n` +
+        '  顺序是"<经度>,<纬度>"（lng,lat）。若你从 Google Maps 链接抄的（那里是纬度在前、\n' +
+        '  经度在后，即 lat,lng），请把两个数字对调，如 113.9381961,22.2902678',
+    );
+  }
+  return { lng, lat };
+}
+
 function printUsage() {
-  console.log('用法（两条通道各有 npm 脚本名；等价的裸 flag 是 --anchor / --track）：');
+  console.log('用法（三条通道各有 npm 脚本名；等价的裸 flag 是 --anchor / --track / --coord）：');
   console.log('  npm run fix-gps                                       全量扫描所有文件夹');
   console.log('  npm run fix-gps:anchor -- 文件夹                      锚点路：只处理指定文件夹');
   console.log('  npm run fix-gps:anchor -- 文件夹 --target a.JPG --ref b.HEIC   手动指定目标与参照（同文件夹）');
@@ -2405,6 +2482,8 @@ function printUsage() {
   console.log('                                                        窗内的写、窗外的逐张打印后跳过（交给锚点路）');
   console.log('  npm run fix-gps:track -- 文件夹 --review              轨迹审阅页：高德底图 + 轨迹折线 + 落点（带序号）');
   console.log('                                                        + 手机锚点照；可排除某几张后复制写入命令');
+  console.log('  npm run fix-gps:manual -- 文件夹 --coord "lng,lat"    手动坐标路：把指定坐标写入该文件夹全部缺 GPS 的照片');
+  console.log('                                                        （坐标口径 WGS84；境内 GCJ02 需先转 WGS84；--yes 免确认）');
 }
 
 /**
@@ -2429,6 +2508,76 @@ async function runBatch(targets, ref, filterDir) {
   for (const target of targets) {
     try {
       await writeGps(target, ref);
+      console.log(color.green(`✅ 已写入并验证：${target.fileName}`));
+      writtenList.push(`${target.dirName}/${target.fileName}`);
+    } catch (err) {
+      console.error(color.red(`\n⛔ ${err.message}`));
+      console.error(color.red('已停止全部后续写入。'));
+      await printSummary(writtenList.length, 0, writtenList);
+      process.exit(1);
+    }
+  }
+
+  await printSummary(writtenList.length, 0, writtenList);
+}
+
+/**
+ * 手动坐标通道（--coord）：把用户指定的固定坐标写入文件夹内全部缺 GPS 的照片。
+ * 与 runBatch（--all）同构：打印摘要 → 一次确认 → 逐张写入；任一张验证失败即停。
+ * 写入复用 writeGpsFromCoord()（溯源 mode=manual、不写海拔、写入后验证全部继承）。
+ * 坐标口径：写进照片 EXIF，一律 WGS84（见 photo-metadata.md「坐标系纪律」）；境内用户
+ * 若把高德拾取器的 GCJ02 直接填进来会静默偏移 400–700 m，摘要里醒目提示。
+ */
+async function runManual(filterDir, coord, yes) {
+  const dirPath = path.join(ORIGIN_DIR, filterDir);
+  const { photos } = await scanDirForReview(filterDir);
+  const targets = photos
+    .filter((p) => p.kind === 'target')
+    .map((p) => ({
+      dirName: filterDir,
+      fileName: p.file,
+      filePath: path.join(dirPath, p.file),
+    }));
+
+  if (targets.length === 0) {
+    const done = photos.filter((p) => p.kind === 'done').length;
+    console.log(
+      '✅ 没有缺 GPS 的照片，无需处理。' +
+        (done > 0 ? `（另有 ${done} 张相机照已带坐标）` : ''),
+    );
+    return;
+  }
+
+  console.log(
+    color.cyan(
+      `\n手动坐标通道：将坐标（${coord.lng}, ${coord.lat}）写入 "${filterDir}" 中 ` +
+        `${targets.length} 张缺 GPS 的照片。`,
+    ),
+  );
+  console.log(
+    color.yellow(
+      '⚠️ 坐标口径 WGS84、顺序"经度,纬度"（lng,lat）。境内若从高德拾取器拿的 GCJ02，' +
+        '需先转成 WGS84 再填；从 Google Maps 链接抄的要先调换顺序（链接是 lat,lng），' +
+        '否则会偏移数百米甚至上千公里。',
+    ),
+  );
+
+  const confirmed = await confirmBatch(
+    color.cyan(
+      `\n将以上 ${targets.length} 张照片统一标在这个坐标：[y] 确认  [其他键] 放弃 > `,
+    ),
+    yes,
+  );
+  if (confirmed !== true) {
+    if (confirmed === null) process.exit(1);
+    console.log(color.yellow('已放弃，未写入任何照片。'));
+    return;
+  }
+
+  const writtenList = [];
+  for (const target of targets) {
+    try {
+      await writeGpsFromCoord(target, coord.lng, coord.lat);
       console.log(color.green(`✅ 已写入并验证：${target.fileName}`));
       writtenList.push(`${target.dirName}/${target.fileName}`);
     } catch (err) {
@@ -2487,9 +2636,9 @@ async function main() {
     process.exit(1);
   }
 
-  // 审阅页 / 计划模式 / 轨迹终端报告：只面向单个文件夹，直接做目录预检，跳过全量扫描
-  // （这些路径自带校验链，不需要 missing / refs 池）
-  if (args.review || args.planStdin || args.track) {
+  // 审阅页 / 计划模式 / 轨迹终端报告 / 手动坐标通道：只面向单个文件夹，直接做目录
+  // 预检，跳过全量扫描（这些路径自带校验链，不需要 missing / refs 池）
+  if (args.review || args.planStdin || args.track || args.coord) {
     const subDirs = (await fs.readdir(ORIGIN_DIR, { withFileTypes: true }))
       .filter((e) => e.isDirectory())
       .map((e) => e.name)
@@ -2501,6 +2650,10 @@ async function main() {
         ),
       );
       process.exit(1);
+    }
+    if (args.coord) {
+      // 手动坐标通道：不需要高德 key、不需要审阅页，直接把固定坐标写入全部缺坐标照片
+      return runManual(filterDir, args.coord, args.yes);
     }
     if (args.review) {
       // 高德 key 预检（AGENTS.md S3：假设配置在位、预检一次、缺失即报错退出，不做兜底）：
@@ -2850,4 +3003,6 @@ module.exports = {
   suggestTzOffset,
   parseArgs,
   parseTzValue,
+  parseCoord,
+  buildGeoSourceValue,
 };
