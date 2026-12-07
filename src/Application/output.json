@@ -3213,5 +3213,1619 @@
         "device": "phone"
       }
     ]
+  },
+  {
+    "lat": 22.314019444444444,
+    "lng": 113.93071111111112,
+    "thumbnailLink": "/data/photos/香港国际机场/DSC05428_thumb.webp",
+    "displayLink": "/data/photos/香港国际机场/DSC05428_display.avif",
+    "fileName": "DSC05428.JPG",
+    "dirName": "香港国际机场",
+    "description": "香港国际机场",
+    "takenAt": "2026-11-23T14:44:21",
+    "pinKind": "photo",
+    "photos": [
+      {
+        "fileName": "DSC05401.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05401_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05401_display.avif",
+        "lat": 22.314270030987164,
+        "lng": 113.92939304993253,
+        "takenAt": "2026-11-23T13:48:29",
+        "device": "camera",
+        "geoSource": "Walking 2026-11-23T081701Z Hongkong Airport.gpx"
+      },
+      {
+        "fileName": "DSC05402.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05402_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05402_display.avif",
+        "lat": 22.314248847646773,
+        "lng": 113.92933380414313,
+        "takenAt": "2026-11-23T13:48:45",
+        "device": "camera",
+        "geoSource": "Walking 2026-11-23T081701Z Hongkong Airport.gpx"
+      },
+      {
+        "fileName": "DSC05408.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05408_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05408_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:19:48",
+        "device": "camera",
+        "geoSource": "IMG_6364.HEIC"
+      },
+      {
+        "fileName": "DSC05412.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05412_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05412_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:34:36",
+        "device": "camera",
+        "geoSource": "IMG_6364.HEIC"
+      },
+      {
+        "fileName": "DSC05413.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05413_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05413_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:34:47",
+        "device": "camera",
+        "geoSource": "IMG_6364.HEIC"
+      },
+      {
+        "fileName": "DSC05416.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05416_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05416_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:37:33",
+        "device": "camera",
+        "geoSource": "IMG_6364.HEIC"
+      },
+      {
+        "fileName": "DSC05419.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05419_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05419_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:37:44",
+        "device": "camera",
+        "geoSource": "IMG_6364.HEIC"
+      },
+      {
+        "fileName": "DSC05423.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05423_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05423_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:41:08",
+        "device": "camera",
+        "geoSource": "IMG_6364.HEIC"
+      },
+      {
+        "fileName": "DSC05424.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05424_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05424_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:42:00",
+        "device": "camera",
+        "geoSource": "IMG_6364.HEIC"
+      },
+      {
+        "fileName": "DSC05428.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05428_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05428_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:44:21",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05438.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05438_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05438_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:46:53",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05444.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05444_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05444_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:47:10",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05448.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05448_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05448_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:49:25",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05451.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05451_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05451_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:49:31",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05459.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05459_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05459_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:51:25",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05464.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05464_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05464_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:51:40",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05469.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05469_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05469_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:52:05",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05470.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05470_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05470_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T14:52:17",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05472.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05472_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05472_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T15:02:43",
+        "device": "camera",
+        "geoSource": "IMG_6369.HEIC"
+      },
+      {
+        "fileName": "DSC05486.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05486_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05486_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:17:02",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05490.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05490_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05490_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:17:08",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05493.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05493_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05493_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:17:13",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05495.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05495_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05495_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:17:16",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05498.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05498_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05498_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:17:21",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05504.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05504_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05504_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:17:40",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05505.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05505_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05505_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:17:48",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05510.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05510_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05510_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:21:15",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC05514.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC05514_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC05514_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:32:23",
+        "device": "camera",
+        "geoSource": "IMG_6374.HEIC"
+      },
+      {
+        "fileName": "DSC06622.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC06622_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC06622_display.avif",
+        "lat": 22.315741666666668,
+        "lng": 113.93153333333333,
+        "takenAt": "2026-11-28T18:03:42",
+        "device": "camera",
+        "geoSource": "IMG_6938.HEIC"
+      },
+      {
+        "fileName": "DSC06625.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC06625_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC06625_display.avif",
+        "lat": 22.31621388888889,
+        "lng": 113.93143333333335,
+        "takenAt": "2026-11-28T18:17:24",
+        "device": "camera",
+        "geoSource": "IMG_6949.JPG"
+      },
+      {
+        "fileName": "DSC06627.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC06627_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC06627_display.avif",
+        "lat": 22.31621388888889,
+        "lng": 113.93143333333335,
+        "takenAt": "2026-11-28T18:17:44",
+        "device": "camera",
+        "geoSource": "IMG_6949.JPG"
+      },
+      {
+        "fileName": "DSC06630.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC06630_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC06630_display.avif",
+        "lat": 22.31621388888889,
+        "lng": 113.93143333333335,
+        "takenAt": "2026-11-28T18:17:54",
+        "device": "camera",
+        "geoSource": "IMG_6949.JPG"
+      },
+      {
+        "fileName": "DSC06631.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC06631_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC06631_display.avif",
+        "lat": 22.31621388888889,
+        "lng": 113.93143333333335,
+        "takenAt": "2026-11-28T18:17:59",
+        "device": "camera",
+        "geoSource": "IMG_6949.JPG"
+      },
+      {
+        "fileName": "DSC06635.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC06635_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC06635_display.avif",
+        "lat": 22.31339722222222,
+        "lng": 113.92853611111111,
+        "takenAt": "2026-11-28T18:25:00",
+        "device": "camera",
+        "geoSource": "IMG_6965.HEIC"
+      },
+      {
+        "fileName": "DSC06637.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/DSC06637_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/DSC06637_display.avif",
+        "lat": 22.31339722222222,
+        "lng": 113.92853611111111,
+        "takenAt": "2026-11-28T18:27:25",
+        "device": "camera",
+        "geoSource": "IMG_6965.HEIC"
+      },
+      {
+        "fileName": "IMG_6349.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6349_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6349_display.avif",
+        "lat": 22.31501666666667,
+        "lng": 113.93204444444444,
+        "takenAt": "2026-11-23T14:00:40",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6350.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6350_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6350_display.avif",
+        "lat": 22.31608888888889,
+        "lng": 113.93150277777778,
+        "takenAt": "2026-11-23T14:02:37",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6351.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6351_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6351_display.avif",
+        "lat": 22.31608888888889,
+        "lng": 113.93150277777778,
+        "takenAt": "2026-11-23T14:02:41",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6352.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6352_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6352_display.avif",
+        "lat": 22.316075,
+        "lng": 113.93151111111112,
+        "takenAt": "2026-11-23T14:02:51",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6353.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6353_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6353_display.avif",
+        "lat": 22.316125,
+        "lng": 113.9314888888889,
+        "takenAt": "2026-11-23T14:02:57",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6354.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6354_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6354_display.avif",
+        "lat": 22.316125,
+        "lng": 113.9314888888889,
+        "takenAt": "2026-11-23T14:02:59",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6355.mp4",
+        "type": "video",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6355_thumb.webp",
+        "videoLink": "/data/photos/香港国际机场/IMG_6355_web.mp4",
+        "duration": 49.4494,
+        "lat": 22.3162,
+        "lng": 113.9315,
+        "takenAt": "2026-11-23T14:11:29",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6356.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6356_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6356_display.avif",
+        "lat": 22.315286111111114,
+        "lng": 113.93190833333334,
+        "takenAt": "2026-11-23T14:14:15",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6360.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6360_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6360_display.avif",
+        "lat": 22.31521111111111,
+        "lng": 113.93194444444445,
+        "takenAt": "2026-11-23T14:15:10",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6361.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6361_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6361_display.avif",
+        "lat": 22.31391111111111,
+        "lng": 113.93075555555556,
+        "takenAt": "2026-11-23T14:17:42",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6364.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6364_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6364_display.avif",
+        "lat": 22.3138,
+        "lng": 113.92980833333334,
+        "takenAt": "2026-11-23T14:20:24",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6369.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6369_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6369_display.avif",
+        "lat": 22.314019444444444,
+        "lng": 113.93071111111112,
+        "takenAt": "2026-11-23T15:07:28",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6370.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6370_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6370_display.avif",
+        "lat": 22.31416388888889,
+        "lng": 113.93145833333334,
+        "takenAt": "2026-11-23T15:09:34",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6372.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6372_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6372_display.avif",
+        "lat": 22.314383333333335,
+        "lng": 113.93191666666667,
+        "takenAt": "2026-11-23T15:11:30",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6374.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6374_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6374_display.avif",
+        "lat": 22.315886111111112,
+        "lng": 113.93155555555556,
+        "takenAt": "2026-11-23T15:16:15",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6375.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6375_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6375_display.avif",
+        "lat": 22.316125,
+        "lng": 113.93149444444445,
+        "takenAt": "2026-11-23T15:16:59",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6377.mp4",
+        "type": "video",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6377_thumb.webp",
+        "videoLink": "/data/photos/香港国际机场/IMG_6377_web.mp4",
+        "duration": 35.6689666666667,
+        "lat": 22.3161,
+        "lng": 113.9315,
+        "takenAt": "2026-11-23T15:22:44",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6382.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6382_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6382_display.avif",
+        "lat": 22.305977777777777,
+        "lng": 113.90952222222222,
+        "takenAt": "2026-11-23T16:25:01",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6384.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6384_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6384_display.avif",
+        "lat": 22.302633333333333,
+        "lng": 113.90918611111111,
+        "takenAt": "2026-11-23T16:25:40",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6387.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6387_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6387_display.avif",
+        "lat": 22.302158333333335,
+        "lng": 113.90782222222222,
+        "takenAt": "2026-11-23T16:25:51",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6390.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6390_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6390_display.avif",
+        "lat": 22.301497222222224,
+        "lng": 113.90569166666667,
+        "takenAt": "2026-11-23T16:26:09",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6393.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6393_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6393_display.avif",
+        "lat": 22.300836111111114,
+        "lng": 113.90361666666668,
+        "takenAt": "2026-11-23T16:26:24",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6394.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6394_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6394_display.avif",
+        "lat": 22.300616666666667,
+        "lng": 113.90296944444445,
+        "takenAt": "2026-11-23T16:26:29",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6395.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6395_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6395_display.avif",
+        "lat": 22.30053611111111,
+        "lng": 113.90270277777779,
+        "takenAt": "2026-11-23T16:26:32",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6919.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6919_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6919_display.avif",
+        "lat": 22.314583333333335,
+        "lng": 113.93662222222223,
+        "takenAt": "2026-11-28T17:25:53",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6929.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6929_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6929_display.avif",
+        "lat": 22.31501111111111,
+        "lng": 113.93197500000001,
+        "takenAt": "2026-11-28T18:00:42",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6934.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6934_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6934_display.avif",
+        "lat": 22.31518611111111,
+        "lng": 113.93187777777779,
+        "takenAt": "2026-11-28T18:01:22",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6936.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6936_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6936_display.avif",
+        "lat": 22.31518611111111,
+        "lng": 113.93186111111112,
+        "takenAt": "2026-11-28T18:01:32",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6938.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6938_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6938_display.avif",
+        "lat": 22.315741666666668,
+        "lng": 113.93153333333333,
+        "takenAt": "2026-11-28T18:02:48",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6940.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6940_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6940_display.avif",
+        "lat": 22.31576666666667,
+        "lng": 113.93154166666667,
+        "takenAt": "2026-11-28T18:02:55",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6946.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6946_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6946_display.avif",
+        "lat": 22.316052777777777,
+        "lng": 113.93150277777778,
+        "takenAt": "2026-11-28T18:03:41",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6948.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6948_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6948_display.avif",
+        "lat": 22.316033333333333,
+        "lng": 113.93149444444445,
+        "takenAt": "2026-11-28T18:03:52",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6949.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6949_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6949_display.avif",
+        "lat": 22.31621388888889,
+        "lng": 113.93143333333335,
+        "takenAt": "2026-11-28T18:10:00",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6952.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6952_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6952_display.avif",
+        "lat": 22.31621388888889,
+        "lng": 113.93143333333335,
+        "takenAt": "2026-11-28T18:11:38",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6954.JPG",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6954_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6954_display.avif",
+        "lat": 22.31621388888889,
+        "lng": 113.93143333333335,
+        "takenAt": "2026-11-28T18:12:37",
+        "device": "phone"
+      },
+      {
+        "fileName": "IMG_6965.HEIC",
+        "thumbnailLink": "/data/photos/香港国际机场/IMG_6965_thumb.webp",
+        "displayLink": "/data/photos/香港国际机场/IMG_6965_display.avif",
+        "lat": 22.31339722222222,
+        "lng": 113.92853611111111,
+        "takenAt": "2026-11-28T18:26:10",
+        "device": "phone"
+      }
+    ]
+  },
+  {
+    "lat": 22.29026779999247,
+    "lng": 113.93819609999527,
+    "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06240_thumb.webp",
+    "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06240_display.avif",
+    "fileName": "DSC06240.JPG",
+    "dirName": "香港昂坪360缆车(香港国际机场)",
+    "description": "香港昂坪360缆车(香港国际机场)",
+    "takenAt": "2026-11-28T15:37:11",
+    "pinKind": "photo",
+    "photos": [
+      {
+        "fileName": "DSC06095.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06095_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06095_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:29:13",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06101.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06101_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06101_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:29:39",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06106.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06106_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06106_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:29:52",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06107.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06107_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06107_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:29:55",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06115.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06115_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06115_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:30:09",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06120.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06120_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06120_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:30:29",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06121.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06121_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06121_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:30:33",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06125.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06125_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06125_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:30:41",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06129.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06129_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06129_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:31:15",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06131.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06131_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06131_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:31:23",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06140.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06140_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06140_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:31:41",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06147.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06147_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06147_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:31:57",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06152.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06152_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06152_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:32:04",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06172.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06172_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06172_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:33:51",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06174.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06174_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06174_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:33:55",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06179.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06179_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06179_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:34:03",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06181.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06181_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06181_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:34:08",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06182.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06182_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06182_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:34:11",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06188.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06188_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06188_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:34:31",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06190.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06190_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06190_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:34:37",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06194.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06194_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06194_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:35:01",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06208.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06208_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06208_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:35:46",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06209.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06209_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06209_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:35:48",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06211.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06211_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06211_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:35:50",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06212.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06212_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06212_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:35:51",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06214.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06214_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06214_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:35:54",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06218.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06218_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06218_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:36:05",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06219.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06219_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06219_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:36:07",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06220.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06220_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06220_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:36:08",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06224.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06224_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06224_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:36:21",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06225.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06225_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06225_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:36:29",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06227.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06227_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06227_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:36:38",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06231.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06231_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06231_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:36:41",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06235.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06235_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06235_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:37:03",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06240.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06240_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06240_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:37:11",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06242.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06242_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06242_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:37:15",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06244.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06244_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06244_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:37:23",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06246.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06246_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06246_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:37:32",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06250.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06250_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06250_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:37:48",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06252.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06252_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06252_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:37:51",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06261.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06261_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06261_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:38:54",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06264.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06264_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06264_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:38:57",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06270.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06270_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06270_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T15:39:07",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06375.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06375_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06375_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:54:51",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06377.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06377_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06377_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:54:53",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06378.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06378_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06378_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:54:55",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06380.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06380_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06380_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:03",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06382.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06382_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06382_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:16",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06383.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06383_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06383_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:17",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06384.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06384_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06384_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:18",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06385.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06385_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06385_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:19",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06387.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06387_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06387_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:21",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06389.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06389_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06389_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:24",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06392.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06392_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06392_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:29",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06393.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06393_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06393_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:31",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06394.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06394_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06394_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:33",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06395.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06395_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06395_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:34",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06396.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06396_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06396_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:36",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06398.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06398_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06398_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:40",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06399.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06399_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06399_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:42",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06400.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06400_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06400_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:43",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06401.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06401_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06401_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:55:45",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06406.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06406_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06406_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:56:06",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06411.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06411_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06411_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:56:25",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06423.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06423_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06423_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:57:23",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06428.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06428_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06428_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:57:47",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06442.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06442_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06442_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:58:17",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06456.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06456_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06456_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:59:06",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06463.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06463_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06463_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:59:16",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06467.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06467_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06467_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:59:27",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06470.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06470_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06470_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T16:59:39",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06482.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06482_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06482_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:00:42",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06485.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06485_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06485_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:00:47",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06487.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06487_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06487_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:00:50",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06500.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06500_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06500_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:01:31",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06501.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06501_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06501_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:01:32",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06504.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06504_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06504_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:01:35",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06508.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06508_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06508_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:01:42",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06512.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06512_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06512_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:01:50",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06516.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06516_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06516_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:01:59",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06521.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06521_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06521_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:02:14",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06524.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06524_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06524_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:02:25",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06529.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06529_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06529_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:02:42",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06533.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06533_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06533_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:02:47",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06534.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06534_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06534_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:02:55",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06539.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06539_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06539_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:03:05",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06546.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06546_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06546_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:03:22",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06570.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06570_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06570_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:04:53",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06571.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06571_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06571_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:04:56",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06575.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06575_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06575_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:05:02",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      },
+      {
+        "fileName": "DSC06580.JPG",
+        "thumbnailLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06580_thumb.webp",
+        "displayLink": "/data/photos/香港昂坪360缆车(香港国际机场)/DSC06580_display.avif",
+        "lat": 22.29026779999247,
+        "lng": 113.93819609999527,
+        "takenAt": "2026-11-28T17:05:10",
+        "device": "camera",
+        "geoSource": "113.9381961,22.2902678"
+      }
+    ]
   }
 ]
